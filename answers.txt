@@ -1,0 +1,32 @@
+Name:    <Pranathi Chinthalapani>
+net ID:       prc9852
+NYU ID(N#):   N14289468
+
+Number of late days you are taking on this lab:
+5 (using slack days as described in slack.txt)
+
+
+
+Collaborators (who you talked to about the lab, what you talked about):
+N/A
+
+
+
+
+Source material that you consulted:
+1. https://bytes.usc.edu/cs104/wiki/linux/#:~:text=move%20a%20directory.-,Flags,of%20arguments%20after%20flags%20might).
+2. https://bytes.usc.edu/cs104/wiki/linux/#flags
+3. https://unix.stackexchange.com/questions/285575/whats-the-difference-between-a-flag-an-option-and-an-argument
+
+
+
+Other acknowledgments:
+Implented both the: 
+1. -h flag
+2. Correctly Handle Symbolic Links in ls -l:
+    $ ln -s main.c main.c.link command created the main.c.link file which I have included 
+
+
+
+Anything else you'd like us to know:
+n/a
